@@ -11,4 +11,11 @@
     <Folder Include="Новая папка\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Test1\Test1.csproj" />
+    <ProjectReference Include="..\Test2\Test2.csproj" />
+    <ProjectReference Include="..\Test3\Test3.csproj" />
+    <ProjectReference Include="..\Test4\Test4.csproj" />
+  </ItemGroup>
+
 </Project>
